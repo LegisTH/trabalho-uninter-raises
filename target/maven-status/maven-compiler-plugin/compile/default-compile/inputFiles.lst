@@ -1,4 +1,5 @@
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\config\DataInitializer.java
+C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\config\OpenApiConfig.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\config\SecurityConfig.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\controller\AuditoriaController.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\controller\AuthController.java
@@ -19,8 +20,12 @@ C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_re
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\controller\PromocaoProdutoController.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\controller\UnidadeController.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\controller\UsuarioController.java
+C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\controller\UsuarioPapelController.java
+C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\dto\CriarPedido.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\dto\LoginRequest.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\dto\LoginResponse.java
+C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\dto\RespostaGateway.java
+C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\dto\SolicitarPagamento.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\entity\Auditoria.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\entity\CarteiraPontuacao.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\entity\Categoria.java
@@ -68,6 +73,7 @@ C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_re
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\CategoriaService.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\ConsentimentoFidelidadeService.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\EstoqueService.java
+C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\GatewayPagamentoService.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\ItemPedidoService.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\JwtAuthenticationFilter.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\JwtService.java
@@ -83,4 +89,5 @@ C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_re
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\PromocaoService.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\UnidadeService.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\UsuarioDetailsService.java
+C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\UsuarioPapelService.java
 C:\Users\GSGAMERSTORE\Documents\rede-restaurantes\src\main\java\com\rede\rede_restaurantes\service\UsuarioService.java

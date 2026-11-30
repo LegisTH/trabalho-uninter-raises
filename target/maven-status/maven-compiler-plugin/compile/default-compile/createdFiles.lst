@@ -24,7 +24,9 @@ com\rede\rede_restaurantes\controller\ProdutoController.class
 com\rede\rede_restaurantes\config\SecurityConfig.class
 com\rede\rede_restaurantes\entity\PromocaoProduto.class
 com\rede\rede_restaurantes\service\ProdutoService.class
+com\rede\rede_restaurantes\service\UsuarioPapelService.class
 com\rede\rede_restaurantes\entity\ProdutoUnidade.class
+com\rede\rede_restaurantes\dto\RespostaGateway.class
 com\rede\rede_restaurantes\controller\AuditoriaController.class
 com\rede\rede_restaurantes\entity\Usuario.class
 com\rede\rede_restaurantes\controller\AuthController.class
@@ -36,10 +38,12 @@ com\rede\rede_restaurantes\repository\ProdutoUnidadeRepository.class
 com\rede\rede_restaurantes\entity\Papel.class
 com\rede\rede_restaurantes\entity\Pedido.class
 com\rede\rede_restaurantes\repository\PromocaoRepository.class
+com\rede\rede_restaurantes\dto\CriarPedido.class
 com\rede\rede_restaurantes\controller\PapelController.class
 com\rede\rede_restaurantes\repository\CategoriaRepository.class
 com\rede\rede_restaurantes\entity\Promocao.class
 com\rede\rede_restaurantes\repository\MovimentacaoEstoqueRepository.class
+com\rede\rede_restaurantes\service\GatewayPagamentoService.class
 com\rede\rede_restaurantes\controller\PagamentoController.class
 com\rede\rede_restaurantes\service\UsuarioDetailsService.class
 com\rede\rede_restaurantes\config\DataInitializer.class
@@ -52,8 +56,10 @@ com\rede\rede_restaurantes\service\PromocaoProdutoService.class
 com\rede\rede_restaurantes\repository\AuditoriaRepository.class
 com\rede\rede_restaurantes\repository\PedidoPromocaoRepository.class
 com\rede\rede_restaurantes\service\ItemPedidoService.class
+com\rede\rede_restaurantes\dto\SolicitarPagamento.class
 com\rede\rede_restaurantes\entity\UsuarioPapelId.class
 com\rede\rede_restaurantes\entity\Pagamento.class
+com\rede\rede_restaurantes\controller\UsuarioPapelController.class
 com\rede\rede_restaurantes\entity\MovimentacaoPontuacao.class
 com\rede\rede_restaurantes\service\PromocaoService.class
 com\rede\rede_restaurantes\dto\LoginRequest.class
@@ -74,6 +80,7 @@ com\rede\rede_restaurantes\service\AuthService.class
 com\rede\rede_restaurantes\controller\PromocaoProdutoController.class
 com\rede\rede_restaurantes\repository\UsuarioPapelRepository.class
 com\rede\rede_restaurantes\controller\UsuarioController.class
+com\rede\rede_restaurantes\dto\CriarPedido$Item.class
 com\rede\rede_restaurantes\controller\EstoqueController.class
 com\rede\rede_restaurantes\service\AuditoriaService.class
 com\rede\rede_restaurantes\entity\Produto.class
